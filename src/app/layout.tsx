@@ -1,0 +1,3 @@
+import type { Metadata } from "next";import {ShopProvider} from "@/context/ShopContext";import Header from "@/components/Header";import Footer from "@/components/Footer";import "./globals.css";
+export const metadata:Metadata={title:"ShopSense AI — Shop smarter",description:"Discover products you'll love with intelligent recommendations and a personal AI shopping assistant.",metadataBase:new URL("https://shopsense.example")};
+export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en"><body><ShopProvider><Header/><main>{children}</main><Footer/></ShopProvider></body></html>}
